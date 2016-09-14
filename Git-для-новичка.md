@@ -23,6 +23,15 @@
 
 # Git flow
 
+## Добавление удаленного репозитория
+
+Для работы с удаленным репозиторием необходимо добавить его к себе, выполняем:
+
+```
+git remote add upstream git@github.com:yegorf1/RogueBot.git
+```
+
+
 ## Структура и описание веток
 
 ### master
@@ -140,7 +149,7 @@ Development ветка, в нее сливаются все новые изме�
 Находясь в ветке `master` выполняем следующее:
 
 ```bash
- git reset --hard origin/master
+ git reset --hard upstream/master
 ```
 
 
